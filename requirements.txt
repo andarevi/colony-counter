@@ -1,0 +1,9 @@
+# CPU-only PyTorch: much smaller and faster to install than the default CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+cellpose>=3.1,<4
+streamlit>=1.50
+opencv-python-headless
+numpy
+pandas
+pillow
